@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7c6dc">
+
+  <meta name="description" content="Un pequeño universo creado con cariño para Daniela.">
+
+  <title>Un pequeño universo para Daniela 🍓</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- BIENVENIDA -->
+  <div class="welcome" id="welcome">
+    <div class="welcome-content">
+      <span class="welcome-strawberry">🍓</span>
+      <p class="eyebrow">Una pequeña sorpresa</p>
+      <h1>Hay mundos que merecen ser descubiertos...</h1>
+      <p>Y este pequeño universo tiene algo de ti.</p>
+      <button id="enter">Entrar a mi pequeño universo ♡</button>
+      <span class="welcome-footer">Hecho especialmente para Daniela</span>
+    </div>
+  </div>
+
+  <!-- FONDO -->
+  <div class="grain"></div>
+  <div id="particles"></div>
+
+  <div class="float f1">🍓</div>
+  <div class="float f2">✦</div>
+  <div class="float f3">♡</div>
+
+  <!-- PORTADA -->
+  <header id="inicio">
+    <nav class="navigation">
+      <a href="#inicio" class="logo">D. ♡</a>
+      <div>
+        <a href="#universo">Tu mundo</a>
+        <a href="#dante">Dante</a>
+        <a href="#noche">Misterio</a>
+        <a href="#carta">Una nota</a>
+      </div>
+    </nav>
+
+    <div class="hero reveal">
+
+      <div class="hero-art">🍓</div>
+
+      <div class="eyebrow">Un detalle hecho con cariño</div>
+
+      <h1>Un universo<br>para <span>Daniela</span></h1>
+
+      <p class="subtitle">
+        Un pequeño mundo de tonos rosados y azules,
+        historias extraordinarias, un poquito de misterio
+        y muchas frutillas.
+      </p>
+
+      <a class="scroll" href="#universo">
+        Descubrir este pequeño mundo
+        <span>↓</span>
+      </a>
+
+      <div class="hero-decoration">✦　♡　✦</div>
+    </div>
+
+    <div class="hero-bottom">Una historia hecha de pequeños detalles</div>
+  </header>
+
+  <main>
+
+    <!-- CAPÍTULO 1 -->
+    <section id="universo">
+      <div class="wrap reveal">
+
+        <div class="section-tag">Capítulo primero · Tu esencia</div>
+
+        <h2>Las pequeñas cosas que te hacen tú</h2>
+
+        <p class="intro">
+          Hay gustos que parecen vivir en mundos distintos,
+          pero juntos forman una combinación única.
+          Este rinconcito reúne algunos de los tuyos.
+        </p>
+
+        <div class="cards">
+
+          <article class="card">
+            <div class="icon">🍓</div>
+            <span class="card-number">01</span>
+            <h3>Un mundo de frutillas</h3>
+            <p>
+              Pequeñas, dulces y bonitas. Como esos detalles
+              sencillos que, sin hacer ruido, consiguen
+              alegrar un día entero.
+            </p>
+            <span class="card-decoration">Sweet little things ♡</span>
+          </article>
+
+          <article class="card">
+            <div class="icon">🌸💙</div>
+            <span class="card-number">02</span>
+            <h3>Entre rosado y azul</h3>
+            <p>
+              Un poquito de ternura y un poquito de calma.
+              Dos colores que hacen que este pequeño
+              universo tenga tu esencia.
+            </p>
+            <span class="card-decoration">Your colors ✦</span>
+          </article>
+
+          <article class="card">
+            <div class="icon">📚</div>
+            <span class="card-number">03</span>
+            <h3>Historias que atrapan</h3>
+            <p>
+              Desde viajes imposibles hasta relatos oscuros:
+              siempre hay otra página, otro misterio y otro
+              mundo por descubrir.
+            </p>
+            <span class="card-decoration">Another chapter...</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 2: DANTE -->
+    <section class="dante" id="dante">
+      <div class="wrap reveal">
+
+        <div class="section-tag">Capítulo segundo · Dante</div>
+
+        <h2>«El amor que mueve el sol y las otras estrellas»</h2>
+
+        <p class="intro">
+          En La Divina Comedia, Dante atraviesa tres reinos
+          en un viaje que va de la oscuridad hacia la luz.
+          Beatriz representa una guía y una inspiración
+          que transforma su camino.
+        </p>
+
+        <div class="journey">
+
+          <button class="realm" data-realm="inferno">
+            <div class="icon">🔥</div>
+            <b>Infierno</b>
+            <p>El comienzo entre sombras.</p>
+            <span>Descubrir ↓</span>
+          </button>
+
+          <button class="realm" data-realm="purgatorio">
+            <div class="icon">⛰️</div>
+            <b>Purgatorio</b>
+            <p>El camino hacia el cambio.</p>
+            <span>Descubrir ↓</span>
+          </button>
+
+          <button class="realm" data-realm="paraiso">
+            <div class="icon">✨</div>
+            <b>Paraíso</b>
+            <p>El encuentro con la luz.</p>
+            <span>Descubrir ↓</span>
+          </button>
+
+        </div>
+
+        <div class="realm-detail" id="realmDetail" aria-live="polite">
+          <span>✦ Un viaje extraordinario ✦</span>
+          <p>Elige uno de los tres reinos para descubrir su historia.</p>
+        </div>
+
+        <p class="note">
+          «A veces, una persona convierte una historia
+          que ya conocías en algo que quieres volver a leer».
+        </p>
+
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 3: TERROR -->
+    <section class="night" id="noche">
+      <div class="fog"></div>
+
+      <div class="wrap reveal">
+
+        <div class="section-tag">Capítulo tercero · Después de medianoche</div>
+
+        <h2>Un poquito de miedo… 👁</h2>
+
+        <p class="intro">
+          Porque no todo tiene que ser dulce y luminoso.
+          También hay espacio para los sustos, los payasos
+          inquietantes y esas historias que te hacen mirar
+          dos veces detrás de la puerta.
+        </p>
+
+        <div class="spooky-grid">
+
+          <article class="spooky">
+            <div class="spooky-symbol">🎈</div>
+            <h3>Cuando aparece Pennywise</h3>
+            <p>
+              Un globo rojo, una sonrisa demasiado grande
+              y la sensación de que el miedo puede esconderse
+              donde menos lo esperas.
+            </p>
+            <span>We all float down here...</span>
+          </article>
+
+          <article class="spooky">
+            <div class="spooky-symbol">🩸</div>
+            <h3>Una noche al estilo Terrifier</h3>
+            <p>
+              Humor retorcido, tensión y terror extremo
+              para quienes disfrutan las historias que no
+              son precisamente para dormir con la luz apagada.
+            </p>
+            <span>Sweet nightmares.</span>
+          </article>
+
+        </div>
+
+        <div class="night-footer">No mires demasiado tiempo a la oscuridad.</div>
+
+      </div>
+    </section>
+
+    <!-- CARTA FINAL -->
+    <section id="carta">
+      <div class="wrap reveal">
+
+        <div class="section-tag">Último capítulo · Una pequeña nota</div>
+
+        <h2>Algo que quería decirte</h2>
+
+        <p class="intro">
+          Algunas cosas se sienten mejor cuando se escriben.
+        </p>
+
+        <div class="envelope-area">
+
+          <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">♡</div>
+
+            <div class="letter-paper">
+              <div class="letter-content">
+
+                <span class="letter-date">Una pequeña carta para ti</span>
+
+                <h3>Querida Daniela...</h3>
+
+                <p>
+                  Hice este pequeño rincón pensando
+                  en esas cosas que te gustan: las frutillas,
+                  el rosado, el azul, los libros y hasta ese
+                  gusto tuyo por el terror.
+                </p>
+
+                <p>
+                  No pretende ser perfecto; solo quería crear
+                  algo que tuviera un poquito de tu mundo.
+                  Me gusta conocerte, descubrir tus gustos
+                  y encontrar razones para sonreír cuando hablamos.
+                </p>
+
+                <p>
+                  Y si algún día te apetece, me encantaría
+                  seguir descubriendo contigo más capítulos,
+                  sin saltarme las páginas.
+                </p>
+
+                <div class="sign">Con cariño, para ti. ♡</div>
+
+                <div class="secret" id="secret">
+                  <div>✦ Una última cosita ✦</div>
+                  No sé explicarlo del todo, Daniela,
+                  pero me gustas muchísimo. Y quizá por eso
+                  hasta hacer una página sobre tus cosas
+                  se siente como una bonita manera de
+                  acercarme un poquito más a ti. 🍓
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <button id="openLetter">
+            Abrir mi pequeña carta ♡
+          </button>
+
+          <p class="letter-hint">Hay palabras que esperan su momento...</p>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Hecho con cariño, entre frutillas, estrellas
+    y un poquito de misterio. 🍓
+    <div>Para Daniela · 2026 ♡</div>
+  </footer>
+
+</body>
+</html>
